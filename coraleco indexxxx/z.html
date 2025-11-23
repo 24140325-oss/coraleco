@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como reutilizar el plastico de los mares</title>
+
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+    }
+
+
+    /* HEADER */
+    header {
+        background: #000;
+        color: #fff;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+    }
+
+
+    .logo {
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+
+    header nav a {
+        margin-left: 20px;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+
+    /* HERO */
+    .hero {
+        margin-top: 80px;
+        width: 100%;
+        height: 380px;
+        background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+    }
+
+
+    .hero-text {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        background: rgba(0,0,0,0.45);
+        padding: 20px 40px;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+
+    /* SECCIONES */
+    .section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+        padding: 70px 10%;
+        flex-wrap: wrap;
+    }
+
+
+    .section img {
+        width: 100%;
+        max-width: 420px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+
+    .text {
+        flex: 1;
+        min-width: 300px;
+    }
+
+
+    h2 {
+        color: #0e6868;
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+
+    /* SECCIÓN MORADA */
+    .purple-section {
+        background: #dcd2eb;
+        text-align: center;
+        padding: 80px 10%;
+    }
+
+
+    .purple-section img {
+        width: 300px;
+        margin-bottom: 15px;
+    }
+
+
+    /* COLUMNAS */
+    .columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 40px;
+        padding: 80px 10%;
+    }
+
+
+    .col {
+        background: #f5f5f5;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+<header>
+    <div class="logo">CORALECO</div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Quiénes Somos</a>
+        <a href="#">Cómo Trabajamos</a>
+        <a href="#">Proyectos</a>
+        <a href="#">Blog</a>
+
+
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        Reutilización del Plástico que Rescatamos del Mar <br>
+        Uniendo la actividad humana con los hábitats marinos
+    </div>
+</div>
+
+
+<!-- SECCIÓN 1 -->
+<section class="section">
+    <div class="text">
+        <h2>Contaminación del mar</h2>
+        <p>
+            Se estima que cada año 8 millones de toneladas de plástico llegan al océano. Esta contaminación proviene de diversas fuentes, como plásticos de un solo uso, aparejos de pesca y envases. El resultado es catastrófico: la vida marina está en peligro, los ecosistemas se desestabilizan y ahora se encuentra plástico en los alimentos que comemos y el agua que bebemos. Un informe de la ONU afirma que, para 2050, podría haber más plástico en los océanos que peces en peso si no se toman medidas significativas
+        </p>
+    </div>
+
+
+    <img src="https://agua.org.mx/wp-content/uploads/2017/08/Noticia-contaminacio%CC%81n-agua-consecuencias-soluciones.jpg" alt="Coral ejemplo">
+</section>
+
+
+<div class="purple-section" style="
+    background: url('https://cdn0.ecologiaverde.com/es/posts/4/2/2/fondos_marinos_que_son_tipos_y_fotos_3224_600.webp');
+    background-size: cover;
+    background-position: center;
+    padding: 120px 10%;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    position: relative;
+">
+
+
+    <!-- Capa oscura para que se lea mejor -->
+    <div style="
+        background: rgba(0, 0, 0, 0.45);
+        padding: 40px;
+        border-radius: 12px;
+        max-width: 800px;
+        margin: auto;
+    ">
+    <img src="https://www.projectforbuilding.com/wp-content/uploads/2025/07/Project-fo-Building_reciclaje-producto-final.png" width="750" height="500">
+    <h2>Como queremos combatir eso?</h2>
+    <p>
+        Coraleco es una empresa comprometida con la protección de los océanos y la reducción de la contaminación marina. Nuestra misión es combatir el impacto del plástico en el mar transformando los desechos recolectados en productos reciclados y útiles para la vida cotidiana. A través de tecnología sostenible y procesos de reutilización avanzada, Coraleco convierte la basura del océano en materiales renovables, fomentando una economía circular que protege la vida marina y promueve un futuro más limpio para el planeta.
+    </p>
+</div>
+
+
+<!-- SECCIÓN 2 -->
+<section class="section">
+    <img src="https://www.residuosprofesional.com/wp-content/uploads/2018/05/plasticos-mares.jpg" alt="Estructura marina">
+
+
+    <div class="text">
+        <h2>Pasos para limpiar el plástico de los mares</h2>
+        <p>
+          RECOPILACION:
+          Los residuos plásticos oceánicos se recogen en playas, ríos y aguas abiertas mediante diversos métodos. Esta iniciativa utiliza barreras flotantes a gran escala para extraer plástico de la Gran Mancha de Basura del Pacífico, una enorme acumulación de residuos plásticos que equivale aproximadamente al doble del tamaño de Texas.
+        </p>
+    </div>
+</section>
+
+
+<!-- COLUMNAS -->
+<div class="columns">
+    <div class="col">
+        <h2>CLASIFICACIÓN Y LIMPIEZA</h2>
+        <p>Una vez recolectado, el plástico se clasifica cuidadosamente para eliminar contaminantes como agua salada, suciedad y materia orgánica. El plástico oceánico suele estar mezclado con otros residuos, por lo que la clasificación es fundamental para garantizar la calidad. Algunas empresas utilizan sistemas automatizados con inteligencia artificial para clasificar los plásticos por tipo y color, lo que mejora la eficiencia y reduce la contaminación.</p>
+    </div>
+
+
+    <div class="col">
+        <h2>TRITURACIÓN Y  PROCESAMIENTO </h2>
+        <p>El plástico clasificado se tritura en trozos más pequeños y se funde para formar gránulos. Estos gránulos pueden utilizarse como materia prima para crear nuevos productos. Por ejemplo, los residuos plásticos del océano se han utilizado para producir desde muebles de exterior hasta artículos de moda como zapatos y bolsos.</p>
+    </div>
+
+
+    <div class="col">
+        <h2>FABRICACIÓN</h2>
+        <p>Finalmente, el plástico reciclado se transforma en productos nuevos y valiosos. Por ejemplo, Adidas, en colaboración con Parley for the Oceans, lleva creando calzado a partir de plástico oceánico desde 2015. Solo en 2020, Adidas produjo 11 millones de pares de calzado a partir de plástico oceánico, utilizando aproximadamente 2000 toneladas de plástico.</p>
+    </div>
+</div>
+
+
+</body>
+</html>
